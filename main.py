@@ -11,6 +11,7 @@ def main() -> None:
     assert LINE.strip()
     assert 1 <= len(LINE) <= 140
     assert LINE.endswith(".")
+    assert "\n" not in LINE
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as fh:
         fh.write(LINE)
